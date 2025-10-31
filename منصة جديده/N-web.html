@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LDX منصة</title>
+<head>
+  <!-- بسيط: ملف ICO في جذر المشروع -->
+<link rel="lord" href="C:\Users\dell\Desktop\منصة جديده\lord">
+
+<!-- صيغ أو اختيارات أحدث (مستحسن) -->
+<link rel="lord" type="image/png" sizes="32x32" href="C:\Users\dell\Desktop\منصة جديده\lord">
+<link rel="lord" type="image/png" sizes="16x16" href="C:\Users\dell\Desktop\منصة جديده\lord">
+<link rel="apple-touch-lord" sizes="180x180" href="C:\Users\dell\Desktop\منصة جديده\lord">
+
+<!-- (اختياري) SVG -->
+<link rel="lord" type="image/svg+xml" href="C:\Users\dell\Desktop\منصة جديده\lordg">
+
+<!-- (اختياري) لتجربة على بعض المتصفحات القديمة -->
+<link rel="shortcut icon" href="C:\Users\dell\Desktop\منصة جديده\lord">
+
+</head>
+
+
+<style>
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    background-image: radial-gradient(#01a2ff 2px, transparent 2px);
+    background-size: 70px 70px;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+
+.logo {
+    margin-top: 20px;
+}
+
+
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 350px;
+}
+
+
+.dropdown {
+    position: relative;
+}
+.dropdown-btn {
+    background: #0667e6;
+    color: #fff;
+    width: 200px;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+.dropdown-btn:hover {
+    background: #000;
+    color: #00b7ff;
+}
+.arrow {
+    transition: transform 0.3s;
+}
+.dropdown.active .arrow {
+    transform: rotate(180deg);
+}
+
+.menu {
+    display: none;
+    position: absolute;
+    top: 60px;
+    width: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #0667e6;
+}
+.menu a {
+    display: block;
+    padding: 14px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.menu a:nth-child(odd) {
+    background: #0667e6;
+    color: #fff;
+}
+.menu a:nth-child(even) {
+    background: #ffffff;
+    color: #0667e6;
+}
+.menu a:hover {
+    filter: brightness(0.8);
+}
+.dropdown.active .menu {
+    display: block;
+    animation: fadeDown 0.35s ease-in-out;
+}
+@keyframes fadeDown {
+    from { opacity: 0; transform: translate(-50%, -10px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+
+.btn {
+    background: #0667e6;
+    color: #ffffff;
+    width: 200px;
+    padding: 18px;
+    border-radius: 12px;
+    display: block;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #000;
+    color: #00b7ff;
+}
+
+
+.slider-container {
+  width: 330px;
+  height: 200px;
+  margin: 35px auto;
+  overflow: hidden;
+  position: relative;
+  border-radius: 15px;
+  border: 3px solid #1e90ff;
+}
+.slider-container img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 100%;
+  transition: left 0.8s ease-in-out;
+}
+.slider-container img.active {
+  left: 0;
+}
+.slider-container img.prev {
+  left: -100%;
+}
+
+
+.names-box {
+    width: 260px;
+    height: 180px;
+    margin: 35px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 2px solid #1e90ff;
+    background: #00000060;
+}
+.scroll {
+    display: flex;
+    flex-direction: column;
+    animation: scrollNames 12s linear infinite;
+}
+.scroll a {
+    padding: 12px 0;
+    color: #a5d9ff;
+    text-decoration: none;
+    font-size: 21px;
+    transition: 0.3s;
+}
+.scroll a:hover {
+    background: #1e90ff;
+    color: #fff;
+    transform: scale(1.08);
+}
+@keyframes scrollNames {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-50%); }
+}
+
+
+.contact-button {
+    background: #0667e6;
+    color: #fff;
+    padding: 15px 25px;
+    font-size: 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+    margin-top: 24px;
+}
+.contact-button:hover {
+    background: #000;
+    color: #00b7ff;
+    transform: scale(1.07);
+}
+
+</style>
+</head>
+
+<body>
+
+<img class="logo" src="https://snu.sohag-univ.edu.eg/main/wp-content/uploads/2025/06/cropped-cropped-cropped-cropped-2-%D9%85%D9%81%D8%B1%D8%BA_-1-1.png" width="300">
+
+<h2>كلية حاسبات و الذكاء الاصطناعي</h2>
+
+<div class="buttons">
+
+  <div class="dropdown">
+    <div class="dropdown-btn">
+      Books & Lecture
+      <span class="arrow">▼</span>
+    </div>
+
+    <div class="menu">
+      <a href="https://drive.google.com/drive/u/0/folders/1W5lJQL0J-vT6MRAWinJIIveBWC7928pN" target="_blank">كتب المحاضره</a>
+      <a href="https://drive.google.com/drive/u/0/folders/1htlbWteTc4Nva-VxvnTaQx7ooSeC_cM7" target="_blank">السكاشن PDF</a>
+      <a href="https://drive.google.com/drive/u/0/folders/1prewh-0pwAGR2oW3i23YV2xSZvDBKj4q" target="_blank">تمارين</a>
+    </div>
+  </div>
+
+  <a class="btn" href="http://193.227.46.44/ZAD_FCI/User_Interface/Login.aspx" target="_blank">Zad منصة</a>
+
+</div>
+
+<hr><hr>
+
+<h2 style="text-align: center;" >: للاستماع أضغط</h2>
+
+<div class="slider-container">
+  <a href="https://www.youtube.com/playlist?list=PLvjWqXvxPMPTmQshU2Zb8J1new2MjDuDk" target="_blank"><img src="https://previews.123rf.com/images/maxkabakov/maxkabakov1708/maxkabakov170801948/84522091-science-concept-painted-blue-word-computer-science-on-digital-data-paper-background.jpg" class="slide active"></a>
+  <a href="https://www.youtube.com/playlist?list=PLZEjCjHzGS_a5qUPC6upncagEJm8bPS1I" target="_blank"><img src="https://scontent.fcai21-4.fna.fbcdn.net/v/t39.30808-6/377569035_1931428020565116_3979341775831660820_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=103&ccb=1-7&_nc_sid=2285d6&_nc_eui2=AeGml9ce5HQ8HwOwQfotOThYoS6Y3wEvuPahLpjfAS-49sobjHMiIh2I-ofI7pSpoCLhKwCvTV1mXe5_pRvqUkzn&_nc_ohc=YM3uRSuWUUYQ7kNvwF9kot-&_nc_oc=Adnvt4aCq0L_EP2NFShf3zmaAInTSzA7fc8y9Mo4esQnaBqfokAETpEvQEUFYKcrLq4&_nc_zt=23&_nc_ht=scontent.fcai21-4.fna&_nc_gid=RjAdxsn9sEmfI94IMe8gcw&oh=00_AfcQIFPP6gU7SAFGRqWxMm213Jz-1urTY92u-_Ka0q6msw&oe=69080A3B" class="slide"></a>
+  <a href="https://www.youtube.com/playlist?list=PL1DUmTEdeA6LXpHtaTyRBok5XnpNzRIfA" target="_blank"><img src="https://png.pngtree.com/thumb_back/fh260/background/20220213/pngtree-data-concept-information-systems-on-billboard-background-it-information-digital-photo-image_11975240.jpg" class="slide"></a>
+  <a href="https://www.youtube.com/watch?v=2Pe_x80FTEY&list=PLHgJu0QcgoBUUOFYht5e8Fvd0v69pQEVc" target="_blank"><img src="https://www.aihra.org.in/wp-content/uploads/2024/09/hr.png" class="slide"></a>
+  <a href="https://www.youtube.com/playlist?list=PLpI-t6SLKihMEpjh0wRYeXTfqOtUSa3u0" target="_blank"><img src="https://i.ytimg.com/vi/ZAqIoDhornk/maxresdefault.jpg" class="slide"></a>
+  <a href="https://www.youtube.com/playlist?list=PL0HDIDr4prB-vEUrRHwZ823CwNWYuxgkH" target="_blank"><img src="https://codedamn-blog.s3.amazonaws.com/wp-content/uploads/2022/11/23115314/cp.jpg" class="slide"></a>
+</div>
+
+<h2>: للتواصل مع الدكاترة</h2>
+
+<div class="names-box">
+  <div class="scroll">
+    <a href="https://wa.me/01006531001" target="_blank">د / رانيا</a>
+    <a href="https://wa.me/01006275290" target="_blank">Math 1 د / أحمد</a>
+    <a href="https://wa.me/01007642660" target="_blank">د / حمدي</a>
+    <a href="https://wa.me/01050060786" target="_blank">د / أحمد ابو حاسوب</a>
+    <a href="https://wa.me/01062202072" target="_blank">د / حنان</a>
+    <a href="https://wa.me/01114129096" target="_blank">د / سهام</a>
+    <a href="https://wa.me/01003117435" target="_blank">Math 0 د / مصطفي</a>
+
+
+    <a href="https://wa.me/01006531001" target="_blank">د / رانيا</a>
+    <a href="https://wa.me/01006275290" target="_blank">Math 1 د / أحمد</a>
+    <a href="https://wa.me/01007642660" target="_blank">د / حمدي</a>
+    <a href="https://wa.me/01050060786" target="_blank">د / أحمد ابو حاسوب</a>
+    <a href="https://wa.me/01062202072" target="_blank">د / حنان</a>
+    <a href="https://wa.me/01114129096" target="_blank">د / سهام</a>
+    <a href="https://wa.me/01003117435" target="_blank">Math 0 د / مصطفي</a>
+  </div>
+</div>
+
+<br><br>
+<p><b>Web Designer / Programmer : LORD_X</b></p>
+<p><b>COMING SOON</b></p>
+<p><b>Ver : 0.8.5</b></p>
+
+<a href="https://wa.me/01095178065" target="_blank" class="contact-button">للتواصل واتس</a>
+
+<script>
+
+
+const dropdown = document.querySelector(".dropdown");
+const dropdownBtn = document.querySelector(".dropdown-btn");
+dropdownBtn.addEventListener("click", () => {
+  dropdown.classList.toggle("active");
+});
+
+
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function changeSlide() {
+  slides[index].classList.remove("active");
+  slides[index].classList.add("prev");
+
+  index = (index + 1) % slides.length;
+
+  slides[index].classList.remove("prev");
+  slides[index].classList.add("active");
+}
+setInterval(changeSlide, 2000);
+
+</script>
+
+
+
+</body>
+</html>
